@@ -1,0 +1,28 @@
+.placeholder-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.page-subtitle {
+  color: var(--text-secondary);
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+.grid-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.p-4 { padding: 16px; }
+.mt-2 { margin-top: 8px; }
+.text-muted { color: var(--text-muted); }
+.text-sm { font-size: 13px; }
+
+.tag-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}

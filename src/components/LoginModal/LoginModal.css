@@ -1,0 +1,126 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  width: 400px;
+  max-width: 90vw;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.modal-header h2 {
+  font-size: 16px;
+  color: var(--white);
+  background-color: var(--header-bg);
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+}
+
+.modal-header h3 {
+  font-size: 20px;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.modal-header p {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.flex-1 { flex: 1; }
+
+.divider {
+  text-align: center;
+  margin: 24px 0;
+  position: relative;
+}
+
+.divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: var(--border-color);
+  z-index: 1;
+}
+
+.divider span {
+  background-color: var(--white);
+  padding: 0 12px;
+  position: relative;
+  z-index: 2;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.password-input {
+  position: relative;
+}
+
+.btn-show-pass {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 13px;
+  color: var(--primary-color);
+}
+
+.warning-text {
+  color: #D97706;
+  background-color: rgba(217, 119, 6, 0.1);
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid rgba(217, 119, 6, 0.3);
+}
+
+.forgot-pass {
+  font-size: 13px;
+  color: var(--primary-color);
+  text-align: right;
+  margin-top: 4px;
+}
+
+.w-full { width: 100%; }
+
+.modal-footer {
+  text-align: center;
+  font-size: 14px;
+}
+
+.modal-footer a {
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+.registration-prompt {
+  border-top: 1px solid var(--border-color);
+  padding-top: 16px;
+  text-align: left;
+}
+
+.registration-prompt h4 {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
